@@ -1,0 +1,209 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #F4F5FA;
+}
+
+html,
+body {
+    overflow-x: hidden;
+    width: 100%;
+}
+
+.menu-content {
+    background-color: black;
+    margin-bottom: 0;
+}
+
+.menu-content a {
+    color: white;
+}
+
+.mau1 {
+    background-color: #21B15F;
+}
+
+.banner-content {
+    background-color: #1F7AB0;
+    margin-top: 0;
+    padding: 100px 0;
+    text-align: center;
+}
+
+.banner-content h1 {
+    margin-top: 0;
+}
+
+.banner-content h1,
+.banner-content p {
+    color: white;
+    text-align: center;
+}
+
+.title {
+    text-align: center;
+    margin: 30px;
+}
+
+.title h2 {
+    font-weight: bold;
+    font-size: 30px;
+}
+
+.new-row-content {
+    display: flex;
+    justify-content: center;
+}
+
+.homestay {
+    background-color: white;
+    border-radius: 10px;
+    width: 100%;
+    height: auto;
+    box-shadow: 0 0 12px rgba(0, 0, 0, 0.12);
+    padding: 20px 14px;
+    margin-bottom: 20px;
+    text-align: left;
+}
+
+.homestay img {
+    width: 100%;
+    height: 260px;
+}
+
+.tafi1 {
+    font-weight: bold;
+    font-size: 30px;
+    margin: 10px 0;
+    color: black;
+}
+
+.tafi2 {
+    color: #A9A4A5;
+    font-size: 15px;
+    margin: 10px 0;
+}
+
+.tafi3 {
+    font-size: 15px;
+    color: black;
+    margin: 10px 0;
+}
+
+.tafi4 {
+    font-weight: bold;
+    font-size: 30px;
+    color: #1CA351;
+    margin: 20px 0;
+}
+
+.main-right-content {
+    background-color: white;
+    border-radius: 10px;
+    width: 100%;
+    height: auto;
+    box-shadow: 0 0 12px rgba(0, 0, 0, 0.12);
+    padding: 20px 14px;
+    margin-bottom: 20px;
+    text-align: left;
+}
+
+.ex-box {
+    background-color: white;
+    border-radius: 10px;
+    width: 100%;
+    height: auto;
+    box-shadow: 0 0 12px rgba(0, 0, 0, 0.12);
+    padding: 20px 20px;
+    margin-bottom: 20px;
+    text-align: left;
+}
+
+.reg-form h3,
+.reg-form span {
+    color: #1D3E57;
+}
+
+.detailed-content {
+    display: flex;
+    justify-content: center;
+}
+
+.reviewer {
+    background-color: white;
+    border-radius: 10px;
+    width: 100%;
+    height: auto;
+    box-shadow: 0 0 12px rgba(0, 0, 0, 0.12);
+    padding: 20px 20px;
+    margin-bottom: 20px;
+    text-align: center;
+}
+
+.reviewer img {
+    height: 200px;
+    width: 80%;
+    border-radius: 50%;
+}
+
+.reviewer h4 {
+    color: #3C6E97;
+}
+
+.reviewer h4,
+.reviewer p {
+    margin: 20px 0;
+}
+
+.footer-content {
+    background-color: black;
+    color: white;
+    text-align: center;
+    padding: 30px 0;
+    font-size: 15px;
+}
+
+
+@media screen and (max-width: 767.98px) {
+    .new-row-content {
+        flex-direction: column;
+    }
+
+    .homestay {
+        width: 100%;
+        border-radius: 0;
+    }
+
+    .homestay img{
+        height: 400px;
+        width: 100%;
+    }
+
+    .main-content,
+    .main-content-left,
+    .list-homestay>div {
+        padding-left: 10px;
+        padding-right: 0;
+    }
+
+    .detailed-content{
+        flex-direction: column;
+        display: block;
+        margin: 0 auto;
+        width: 98%;
+        margin-bottom: 30px;
+    }
+
+    .reviewer{
+        width: 100%;
+    }
+
+    .reviewer img{
+        height: 200px;
+        width: auto;
+    }
+}

@@ -1,5 +1,6 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -7,15 +8,17 @@
 
   <!-- Bootstrap 3.3.7 -->
   <link rel="stylesheet" href="css/bootstrap.min.css">
-  
+
   <!--Embed your CSS here-->
+  <link rel="stylesheet" href="css/styleindex.css">
 
 
 </head>
+
 <body>
 
   <!-- Navbar -->
-  <nav class="navbar"> <!--Menu content-->
+  <nav class="navbar menu-content"> <!--Menu content-->
     <div class="container">
 
       <div class="navbar-header">
@@ -35,7 +38,7 @@
           <li>
             <a href="#">
               Booking Cart
-              <span class="badge badge-booking" id="cart-count">0</span>
+              <span class="mau1 badge badge-booking" id="cart-count">0</span>
             </a>
           </li>
         </ul>
@@ -43,111 +46,117 @@
 
     </div>
   </nav> <!--Finish Menu content-->
-  
+
   <!------------------------------------------------------------------------------------------------------------------------>
 
-  <div> <!--div containing banner content-->
-  
-	<div>
-   		 <div >
-			<h1>Find Your Perfect Homestay</h1>
-			<p>Book cozy and beautiful stays for your next vacation.</p>
-			<br>
-			<a href="#" class="btn btn-success btn-lg">Explore Stays</a>
-		</div>
-	</div>
-   
+  <div class="banner-content"> <!--div containing banner content-->
+
+    <div>
+      <div>
+        <h1>Find Your Perfect Homestay</h1>
+        <p>Book cozy and beautiful stays for your next vacation.</p>
+        <br>
+        <a href="#" class="nut1 btn btn-success btn-lg">Explore Stays</a>
+      </div>
+    </div>
+
   </div> <!-- Finish div containing banner content-->
 
-<!------------------------------------------------------------------------------------------------------------------------>
-  
-  <div> <!--div containing the main content-->
+  <!------------------------------------------------------------------------------------------------------------------------>
 
-    <div> <!--div containing title content-->
-    	<div>
-    		<h2>Popular Homestays</h2>
-    	</div>
+  <div class="main-content"> <!--div containing the main content-->
+
+    <div class="title"> <!--div containing title content-->
+      <div>
+        <h2>Popular Homestays</h2>
+      </div>
     </div> <!--Finish div containing title content-->
 
-    <div> <!--div containing the new row content-->
+    <div class="new-row-content"> <!--div containing the new row content-->
 
-      <div> <!--div containing the main content on the left-->
+      <div class="col-md-7 col-xs-12 main-content-left"> <!--div containing the main content on the left-->
+        <div class="row list-homestay">
+          <!-- Homestay 1 -->
+          <div class="col-xs-12">
+            <div class="row homestay">
+              <div class="col-md-5">
+                <img src="images/h3.jpg" alt="Mountain View">
+              </div>
 
-        <!-- Homestay 1 -->
-        <div>
-          <div>
-            <img src="images/h3.jpg" alt="Mountain View">
+              <div class="col-md-7">
+                <div class="tafi1">Mountain View Cabin</div>
+                <div class="tafi2">
+                  <span class="glyphicon glyphicon-map-marker"></span>
+                  Da Lat, Vietnam
+                </div>
+
+                <div class="tafi3">
+                  Cozy wooden cabin with mountain scenery, fresh air, and modern amenities.
+                </div>
+
+                <div class="tafi4">$85 / night</div>
+
+                <button class="tafi5 btn btn-success">Book Now</button>
+              </div>
+            </div>
           </div>
 
-          <div>
-            <div>Mountain View Cabin</div>
-            <div>
-              <span class="glyphicon glyphicon-map-marker"></span>
-              Da Lat, Vietnam
+          <!-- Homestay 2 -->
+          <div class="col-xs-12">
+            <div class="row homestay">
+              <div class="col-md-5">
+                <img src="images/h2.jpg" alt="Beach House">
+              </div>
+
+              <div class="col-md-7">
+                <div class="tafi1">Beachside Villa</div>
+                <div class="tafi2">
+                  <span class="glyphicon glyphicon-map-marker"></span>
+                  Da Nang, Vietnam
+                </div>
+
+                <div class="tafi3">
+                  Relax in a luxurious villa near the beach with ocean views and private pool.
+                </div>
+
+                <div class="tafi4">$140 / night</div>
+
+                <button class="tafi5 btn btn-success">Book Now</button>
+              </div>
             </div>
+          </div>
 
-            <div>
-              Cozy wooden cabin with mountain scenery, fresh air, and modern amenities.
+          <!-- Homestay 3 -->
+          <div class="col-xs-12">
+            <div class="row homestay">
+              <div class="col-md-5">
+                <img src="images/h4.jpg" alt="City Apartment">
+              </div>
+
+              <div class="col-md-7">
+                <div class="tafi1">Modern City Apartment</div>
+                <div class="tafi2">
+                  <span class="glyphicon glyphicon-map-marker"></span>
+                  Ho Chi Minh City, Vietnam
+                </div>
+
+                <div class="tafi3">
+                  Stylish apartment located in the city center with fast WiFi and smart TV.
+                </div>
+
+                <div class="tafi4">$95 / night</div>
+
+                <button class="tafi5 btn btn-success">Book Now</button>
+              </div>
             </div>
-
-            <div>$85 / night</div>
-
-            <button class="btn btn-success">Book Now</button>
           </div>
         </div>
-
-        <!-- Homestay 2 -->
-        <div>
-          <div>
-            <img src="images/h2.jpg" alt="Beach House">
-          </div>
-
-          <div>
-            <div>Beachside Villa</div>
-            <div>
-              <span class="glyphicon glyphicon-map-marker"></span>
-              Da Nang, Vietnam
-            </div>
-
-            <div>
-              Relax in a luxurious villa near the beach with ocean views and private pool.
-            </div>
-
-            <div>$140 / night</div>
-
-            <button class="btn btn-success">Book Now</button>
-          </div>
-        </div>
-
-        <!-- Homestay 3 -->
-        <div>
-          <div>
-            <img src="images/h4.jpg" alt="City Apartment">
-          </div>
-
-          <div>
-            <div>Modern City Apartment</div>
-            <div>
-              <span class="glyphicon glyphicon-map-marker"></span>
-              Ho Chi Minh City, Vietnam
-            </div>
-
-            <div>
-              Stylish apartment located in the city center with fast WiFi and smart TV.
-            </div>
-
-            <div>$95 / night</div>
-
-            <button class="btn btn-success">Book Now</button>
-          </div>
-        </div>
-
       </div> <!--Finsh div containing the main content on the left-->
 
       <!-- Right Column -->
-      <div> <!--div containing the main content on the right-->
+      <div class="col-md-3 col-xs-12 main-content-right"> <!--div containing the main content on the right-->
 
-        <div>  <!-- div containing the Booking cart contents-->
+        <div class="booking-cart ex-box"> <!-- div containing the Booking cart contents-->
           <h3>
             <span class="glyphicon glyphicon-shopping-cart"></span>
             Booking Cart
@@ -178,8 +187,8 @@
 
         </div> <!-- Finish div containing the Booking cart contents-->
 
-        
-        <div id="tour-registration"> <!-- Tour Registration Form -->
+
+        <div class="reg-form ex-box" id="tour-registration"> <!-- Tour Registration Form -->
 
           <h3>
             <span class="glyphicon glyphicon-send"></span>
@@ -235,73 +244,74 @@
     </div> <!--Finish div containing the new row content-->
 
   </div> <!--Finish div containing the main content-->
-  
- <!------------------------------------------------------------------------------------------------------------------------>
-  
-<div> <!--div containing review content-->
 
-  <div> <!--div containing the review title content-->
-  	<div>
-  		<h2>Customer Reviews</h2>
-  	</div>
-  </div> <!--Finish div containing the review title content-->
+  <!------------------------------------------------------------------------------------------------------------------------>
 
-  <div> <!--div containing detailed review content-->
+  <div class="review-content"> <!--div containing review content-->
 
-    <div>
+    <div class="title review-title-content"> <!--div containing the review title content-->
       <div>
-        <img src="images/f1.jpg" alt="Homestay">
-        <h4>Hyun Bin</h4>
-        <p>
-          "Amazing service and beautiful homestays. The booking process was very easy."
-        </p>
+        <h2>Customer Reviews</h2>
       </div>
-    </div>
+    </div> <!--Finish div containing the review title content-->
 
-    <div>
-      <div>
-        <img src="images/f2.jpg" alt="Homestay">
-        <h4>Park Min Young</h4>
-        <p>
-          "The mountain cabin experience was unforgettable. Highly recommended!"
-        </p>
+    <div class="row detailed-content"> <!--div containing detailed review content-->
+
+      <div class="col-md-3 col-xs-12">
+        <div class="reviewer">
+          <img src="images/f1.jpg" alt="Homestay">
+          <h4>Hyun Bin</h4>
+          <p>
+            "Amazing service and beautiful homestays. The booking process was very easy."
+          </p>
+        </div>
       </div>
-    </div>
 
-    <div>
-      <div>
-        <img src="images/f3.jpg" alt="Homestay">
-        <h4>Son Ye Jin</h4>
-        <p>
-          "Luxury rooms, friendly support, and excellent locations across Vietnam."
-        </p>
+      <div class="col-md-3 col-xs-12">
+        <div class="reviewer">
+          <img src="images/f2.jpg" alt="Homestay">
+          <h4>Park Min Young</h4>
+          <p>
+            "The mountain cabin experience was unforgettable. Highly recommended!"
+          </p>
+        </div>
       </div>
-    </div>
 
-  </div> <!--Finish div containing detailed review content-->
+      <div class="col-md-3 col-xs-12">
+        <div class="reviewer">
+          <img src="images/f3.jpg" alt="Homestay">
+          <h4>Son Ye Jin</h4>
+          <p>
+            "Luxury rooms, friendly support, and excellent locations across Vietnam."
+          </p>
+        </div>
+      </div>
 
-</div> <!--Finish div containing review content-->
-  
+    </div> <!--Finish div containing detailed review content-->
+
+  </div> <!--Finish div containing review content-->
+
   <!------------------------------------------------------------------------------------------------------------------------>
 
   <!-- Footer -->
-  <div> <!--div containing footer content-->
-  
-  	<div>
-  		<div>
-      		<p>© 2026 StayNest Homestay Booking. All rights reserved.</p>
-  		</div>
-  	</div>
-  	
+  <div class="footer-content"> <!--div containing footer content-->
+
+    <div>
+      <div>
+        <p>© 2026 StayNest Homestay Booking. All rights reserved.</p>
+      </div>
+    </div>
+
   </div> <!--Finish div containing footer content-->
- 
-<!------------------------------------------------------------------------------------------------------------------------>
+
+  <!------------------------------------------------------------------------------------------------------------------------>
   <!-- jQuery -->
   <script src="js/Jquery.js"></script>
 
   <!-- Bootstrap JS -->
   <script src="js/bootstrap.min.js"></script>
 
-  
+
 </body>
+
 </html>
