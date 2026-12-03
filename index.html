@@ -1,0 +1,307 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>StayNest Homestay Booking</title>
+
+  <!-- Bootstrap 3.3.7 -->
+  <link rel="stylesheet" href="css/bootstrap.min.css">
+  
+  <!--Embed your CSS here-->
+
+
+</head>
+<body>
+
+  <!-- Navbar -->
+  <nav class="navbar"> <!--Menu content-->
+    <div class="container">
+
+      <div class="navbar-header">
+        <button type="button" class="navbar-toggle collapsed" data-toggle="collapse" data-target="#navbar-menu">
+          <span class="icon-bar"></span>
+          <span class="icon-bar"></span>
+          <span class="icon-bar"></span>
+        </button>
+
+        <a class="navbar-brand" href="#">StayNest</a>
+      </div>
+
+      <div class="collapse navbar-collapse" id="navbar-menu">
+        <ul class="nav navbar-nav navbar-right">
+          <li><a href="#">Homestays</a></li>
+          <li><a href="#">Tour Registration</a></li>
+          <li>
+            <a href="#">
+              Booking Cart
+              <span class="badge badge-booking" id="cart-count">0</span>
+            </a>
+          </li>
+        </ul>
+      </div>
+
+    </div>
+  </nav> <!--Finish Menu content-->
+  
+  <!------------------------------------------------------------------------------------------------------------------------>
+
+  <div> <!--div containing banner content-->
+  
+	<div>
+   		 <div >
+			<h1>Find Your Perfect Homestay</h1>
+			<p>Book cozy and beautiful stays for your next vacation.</p>
+			<br>
+			<a href="#" class="btn btn-success btn-lg">Explore Stays</a>
+		</div>
+	</div>
+   
+  </div> <!-- Finish div containing banner content-->
+
+<!------------------------------------------------------------------------------------------------------------------------>
+  
+  <div> <!--div containing the main content-->
+
+    <div> <!--div containing title content-->
+    	<div>
+    		<h2>Popular Homestays</h2>
+    	</div>
+    </div> <!--Finish div containing title content-->
+
+    <div> <!--div containing the new row content-->
+
+      <div> <!--div containing the main content on the left-->
+
+        <!-- Homestay 1 -->
+        <div>
+          <div>
+            <img src="images/h3.jpg" alt="Mountain View">
+          </div>
+
+          <div>
+            <div>Mountain View Cabin</div>
+            <div>
+              <span class="glyphicon glyphicon-map-marker"></span>
+              Da Lat, Vietnam
+            </div>
+
+            <div>
+              Cozy wooden cabin with mountain scenery, fresh air, and modern amenities.
+            </div>
+
+            <div>$85 / night</div>
+
+            <button class="btn btn-success">Book Now</button>
+          </div>
+        </div>
+
+        <!-- Homestay 2 -->
+        <div>
+          <div>
+            <img src="images/h2.jpg" alt="Beach House">
+          </div>
+
+          <div>
+            <div>Beachside Villa</div>
+            <div>
+              <span class="glyphicon glyphicon-map-marker"></span>
+              Da Nang, Vietnam
+            </div>
+
+            <div>
+              Relax in a luxurious villa near the beach with ocean views and private pool.
+            </div>
+
+            <div>$140 / night</div>
+
+            <button class="btn btn-success">Book Now</button>
+          </div>
+        </div>
+
+        <!-- Homestay 3 -->
+        <div>
+          <div>
+            <img src="images/h4.jpg" alt="City Apartment">
+          </div>
+
+          <div>
+            <div>Modern City Apartment</div>
+            <div>
+              <span class="glyphicon glyphicon-map-marker"></span>
+              Ho Chi Minh City, Vietnam
+            </div>
+
+            <div>
+              Stylish apartment located in the city center with fast WiFi and smart TV.
+            </div>
+
+            <div>$95 / night</div>
+
+            <button class="btn btn-success">Book Now</button>
+          </div>
+        </div>
+
+      </div> <!--Finsh div containing the main content on the left-->
+
+      <!-- Right Column -->
+      <div> <!--div containing the main content on the right-->
+
+        <div>  <!-- div containing the Booking cart contents-->
+          <h3>
+            <span class="glyphicon glyphicon-shopping-cart"></span>
+            Booking Cart
+          </h3>
+
+          <hr>
+
+          <div>
+            <p>No bookings selected.</p>
+          </div>
+
+          <hr>
+
+          <h4>
+            Total:
+            <strong>$<span>0</span></strong>
+          </h4>
+
+          <br>
+
+          <button class="btn btn-primary btn-block" id="checkout-btn">
+            Confirm Booking
+          </button>
+
+          <button class="btn btn-danger btn-block" id="clear-cart-btn">
+            Clear Booking
+          </button>
+
+        </div> <!-- Finish div containing the Booking cart contents-->
+
+        
+        <div id="tour-registration"> <!-- Tour Registration Form -->
+
+          <h3>
+            <span class="glyphicon glyphicon-send"></span>
+            Tour Registration
+          </h3>
+
+          <p>
+            Register for exciting local tours during your stay.
+          </p>
+
+          <form id="tour-form">
+
+            <div class="form-group">
+              <label for="fullname">Full Name</label>
+              <input type="text" class="form-control" id="fullname" placeholder="Enter your full name" required>
+            </div>
+
+            <div class="form-group">
+              <label for="email">Email Address</label>
+              <input type="email" class="form-control" id="email" placeholder="Enter your email" required>
+            </div>
+
+            <div class="form-group">
+              <label for="tour-select">Select Tour</label>
+              <select class="form-control" id="tour-select">
+                <option>Da Lat Mountain Adventure</option>
+                <option>Da Nang Beach Discovery</option>
+                <option>Ho Chi Minh City Food Tour</option>
+                <option>Mekong Delta Experience</option>
+              </select>
+            </div>
+
+            <div class="form-group">
+              <label for="participants">Participants</label>
+              <input type="number" class="form-control" id="participants" min="1" value="1">
+            </div>
+
+            <div class="form-group">
+              <label for="message">Additional Notes</label>
+              <textarea class="form-control" id="message" rows="4" placeholder="Any special requests..."></textarea>
+            </div>
+
+            <button type="submit" class="btn btn-success btn-block">
+              Register Tour
+            </button>
+
+          </form>
+
+        </div> <!-- Finish Tour Registration Form -->
+
+      </div> <!--Finish div containing the main content on the right-->
+
+    </div> <!--Finish div containing the new row content-->
+
+  </div> <!--Finish div containing the main content-->
+  
+ <!------------------------------------------------------------------------------------------------------------------------>
+  
+<div> <!--div containing review content-->
+
+  <div> <!--div containing the review title content-->
+  	<div>
+  		<h2>Customer Reviews</h2>
+  	</div>
+  </div> <!--Finish div containing the review title content-->
+
+  <div> <!--div containing detailed review content-->
+
+    <div>
+      <div>
+        <img src="images/f1.jpg" alt="Homestay">
+        <h4>Hyun Bin</h4>
+        <p>
+          "Amazing service and beautiful homestays. The booking process was very easy."
+        </p>
+      </div>
+    </div>
+
+    <div>
+      <div>
+        <img src="images/f2.jpg" alt="Homestay">
+        <h4>Park Min Young</h4>
+        <p>
+          "The mountain cabin experience was unforgettable. Highly recommended!"
+        </p>
+      </div>
+    </div>
+
+    <div>
+      <div>
+        <img src="images/f3.jpg" alt="Homestay">
+        <h4>Son Ye Jin</h4>
+        <p>
+          "Luxury rooms, friendly support, and excellent locations across Vietnam."
+        </p>
+      </div>
+    </div>
+
+  </div> <!--Finish div containing detailed review content-->
+
+</div> <!--Finish div containing review content-->
+  
+  <!------------------------------------------------------------------------------------------------------------------------>
+
+  <!-- Footer -->
+  <div> <!--div containing footer content-->
+  
+  	<div>
+  		<div>
+      		<p>© 2026 StayNest Homestay Booking. All rights reserved.</p>
+  		</div>
+  	</div>
+  	
+  </div> <!--Finish div containing footer content-->
+ 
+<!------------------------------------------------------------------------------------------------------------------------>
+  <!-- jQuery -->
+  <script src="js/Jquery.js"></script>
+
+  <!-- Bootstrap JS -->
+  <script src="js/bootstrap.min.js"></script>
+
+  
+</body>
+</html>
